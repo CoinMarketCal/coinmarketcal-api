@@ -39,7 +39,7 @@ When `isEstimated` is `true`, `date` is a deadline or the end of a window, not a
 
 ## Use it from an AI agent (MCP)
 
-The MCP server exposes the read endpoints of the API as tools (`list_events`, `get_event`, `list_coins`, …). Event results include the `url` of the event page on coinmarketcal.com. It uses the same key and quota as the REST API.
+The MCP server exposes the read endpoints of the API as tools (`list_events`, `get_event`, `list_coins`, …). Event results include the `url` of the event page on coinmarketcal.com. Auth is either an `x-api-key` header (Cursor, Claude Desktop via `mcp-remote`, …) or OAuth 2.1 (ChatGPT, claude.ai). Both paths use the same workspace quota as the REST API.
 
 | Client | Configuration |
 |---|---|
