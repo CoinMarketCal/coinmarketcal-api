@@ -23,14 +23,16 @@ Every tool is read-only (`readOnlyHint: true`):
 | `list_event_cancellations` | List recently removed or cancelled events. |
 | `get_usage` | Check the connected workspace's active plan and remaining monthly API quota. |
 
-## Example prompts
+## Use cases
 
-- `What's next for Bitcoin?`
-- `Which major catalysts are coming up?`
-- `Which Ethereum upgrades are planned?`
-- `Which upcoming events mention "mainnet"?`
-- `Is Solana tracked by CoinMarketCal, and how many upcoming events does it have?`
-- `How much of my monthly API quota is left?`
+Save a recurring briefing as a scheduled task or automation once the plugin is connected.
+
+| Job | Prompt to paste |
+| --- | --- |
+| Daily portfolio briefing | `Every morning, brief me on upcoming events for Bitcoin, Ethereum, Solana, and Chainlink.` |
+| Major catalysts and upgrades | `Which major catalysts are coming up? Any Ethereum upgrades planned?` |
+| Airdrops and snapshots | `Which upcoming events mention airdrop, snapshot, or claim?` |
+| Check a coin | `Is Solana tracked on CoinMarketCal? How many upcoming events does it have? Have any been cancelled recently? Show the source for the first one.` |
 
 ## Resources
 

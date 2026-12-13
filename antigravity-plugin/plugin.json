@@ -6,9 +6,9 @@
   "description": "Curated crypto events calendar since 2017: search dated, sourced, and impact-scored catalysts for 14,000+ coins via read-only MCP tools.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "What's next for Bitcoin?",
-    "Which major catalysts are coming up?",
-    "Which Ethereum upgrades are planned?"
+    "Every morning, brief me on upcoming events for Bitcoin, Ethereum, Solana, and Chainlink.",
+    "Which major catalysts are coming up? Any Ethereum upgrades planned?",
+    "Which upcoming events mention airdrop, snapshot, or claim?"
   ],
   "author": {
     "name": "CoinMarketCal",
