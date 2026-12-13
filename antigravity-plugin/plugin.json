@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "coinmarketcal",
+  "displayName": "CoinMarketCal",
+  "version": "1.2.0",
+  "description": "Curated crypto events calendar since 2017: search dated, sourced, and impact-scored catalysts for 14,000+ coins via read-only MCP tools.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What's next for Bitcoin?",
+    "Which major catalysts are coming up?",
+    "Which Ethereum upgrades are planned?"
+  ],
+  "author": {
+    "name": "CoinMarketCal",
+    "email": "contact@coinmarketcal.com",
+    "url": "https://coinmarketcal.com"
+  },
+  "homepage": "https://coinmarketcal.com/developer/docs/mcp",
+  "repository": "https://github.com/CoinMarketCal/coinmarketcal-api",
+  "license": "MIT",
+  "keywords": [
+    "crypto",
+    "cryptocurrency",
+    "events",
+    "calendar",
+    "finance",
+    "bitcoin",
+    "ethereum"
+  ]
+}

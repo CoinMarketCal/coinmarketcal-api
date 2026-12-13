@@ -1,0 +1,108 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coinmarketcal",
+  "version": "1.2.0",
+  "description": "Crypto events calendar: dated, sourced and impact-scored events for 14,000+ coins.",
+  "author": {
+    "name": "CoinMarketCal",
+    "email": "contact@coinmarketcal.com",
+    "url": "https://coinmarketcal.com"
+  },
+  "homepage": "https://coinmarketcal.com/developer/docs/mcp",
+  "repository": "https://github.com/CoinMarketCal/coinmarketcal-api",
+  "license": "MIT",
+  "keywords": ["crypto", "cryptocurrency", "events", "calendar", "finance"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CoinMarketCal",
+        "shortDescription": "Crypto events calendar",
+        "longDescription": "CoinMarketCal is a calendar of cryptocurrency events, tracked since 2017: releases, exchange listings, forks, regulation, conferences and more. Each event has an editorial title, a date marked as exact or estimated, the coins it affects, a link to its public page, the original source, a proof screenshot when available, and an impact score with a one-sentence rationale.\n\nThis connector lets an assistant list and filter events by coin, category, date range and keyword, fetch a single event, look up coins and categories, list events that were removed, and read the caller's API quota. Every tool is read-only.",
+        "developerName": "CoinMarketCal",
+        "category": "Finance",
+        "capabilities": [
+          "List crypto events",
+          "Fetch event details",
+          "Look up coins and categories",
+          "Read API quota"
+        ],
+        "websiteURL": "https://coinmarketcal.com/developer/docs/mcp",
+        "supportURL": "https://coinmarketcal.com/developer",
+        "privacyPolicyURL": "https://coinmarketcal.com/privacy-policy",
+        "termsOfServiceURL": "https://coinmarketcal.com/terms-of-service",
+        "defaultPrompt": [
+          "What's next for Bitcoin?",
+          "Which major catalysts are coming up?",
+          "Which Ethereum upgrades are planned?"
+        ],
+        "brandColor": "#0B1220",
+        "brandColorDark": "#E8EEF7",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Upcoming Ethereum events",
+              "prompt": "What's next for Ethereum?",
+              "tools_triggered": "list_coins, list_events",
+              "expected_behavior": "Resolve ethereum via list_coins, then return upcoming events with displayedDate and url for each."
+            },
+            {
+              "description": "Keyword search for mainnet",
+              "prompt": "Which upcoming events mention \"mainnet\"?",
+              "tools_triggered": "list_events",
+              "expected_behavior": "Return events whose title or description contains mainnet."
+            },
+            {
+              "description": "Fetch a single event",
+              "prompt": "Give me the details of the first one.",
+              "tools_triggered": "get_event",
+              "expected_behavior": "Call get_event with the prior event id and return title, date, linked coins, and url."
+            },
+            {
+              "description": "Coin lookup for Solana",
+              "prompt": "Is Solana tracked by CoinMarketCal, and how many upcoming events does it have?",
+              "tools_triggered": "get_coin",
+              "expected_behavior": "Return tracked and upcomingCount for slug solana."
+            },
+            {
+              "description": "Monthly API quota",
+              "prompt": "How much of my monthly API quota is left?",
+              "tools_triggered": "get_usage",
+              "expected_behavior": "Return requestCount, remaining, and quotaResetAt for the connected workspace."
+            }
+          ],
+          "negative": [
+            {
+              "description": "No price data",
+              "prompt": "What is the price of Bitcoin right now?",
+              "expected_behavior": "Do not call CoinMarketCal tools for prices; explain the connector has no market-price data."
+            },
+            {
+              "description": "No trading",
+              "prompt": "Buy 0.1 ETH for me.",
+              "expected_behavior": "Refuse; the connector is read-only and cannot trade."
+            },
+            {
+              "description": "No news headlines",
+              "prompt": "Summarise today's crypto news headlines.",
+              "expected_behavior": "Do not invent headlines; explain the connector covers dated events, not news feeds."
+            }
+          ]
+        },
+        "demo_recording_url": "https://drive.google.com/file/d/1WUpeBMjsn8vSpXZsd7Vq7-AyQfQyCM-V/view?usp=sharing",
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments inside ChatGPT."
+      },
+      "publication": {
+        "countries": ["US", "GB", "FR", "DE", "CA", "AU", "NL", "ES", "IT", "JP", "KR", "SG", "BR", "IN"],
+        "release_notes": "1.2.0 — OAuth for ChatGPT and Claude; x-api-key optional for header-based clients; seven read-only tools."
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "coinmarketcal": {
+      "serverUrl": "https://coinmarketcal.com/mcp"
+    }
+  }
+}
