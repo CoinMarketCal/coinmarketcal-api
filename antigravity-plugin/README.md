@@ -17,6 +17,7 @@ Every tool is read-only (`readOnlyHint: true`):
 | --- | --- |
 | `list_events` | List and filter upcoming or past crypto events by coin slug, category, date range, impact score, and keyword. |
 | `get_event` | Fetch full details for a single event by ID, including source and proof links. |
+| `get_event_history` | List every recorded version of an event since July 30, 2026 (Elite and Enterprise). |
 | `list_coins` | Search tracked coins to resolve canonical slugs before filtering events. |
 | `get_coin` | Check whether a coin slug is tracked and how many upcoming events it has. |
 | `list_categories` | List editorial event categories (Release, Exchange, Fork, Conference, etc.). |

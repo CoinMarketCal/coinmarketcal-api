@@ -18,20 +18,43 @@ curl -s "https://api.coinmarketcal.com/v2/events?coins=ethereum&limit=5" \
   -H "x-api-key: $COINMARKETCAL_API_KEY"
 ```
 
-Each event looks like this (fields depend on your plan):
+Each event looks like this. Fields outside your plan are `null` or left out; the [Events reference](https://coinmarketcal.com/developer/docs/events) lists the plan of each one.
 
 ```json
 {
   "id": "48291",
   "slug": "ethereum-pectra-upgrade",
+  "url": "https://coinmarketcal.com/event/ethereum-pectra-upgrade",
   "title": "Ethereum Pectra Upgrade",
+  "description": "The Pectra upgrade activates on Ethereum mainnet, bundling EIP-7702 account abstraction, validator-consolidation changes, and increased blob throughput for rollups.",
   "date": "2026-05-06T12:00:00Z",
+  "dateEnd": "",
   "dateType": "date",
   "isEstimated": false,
   "displayedDate": "06 May 2026",
   "categories": ["Release"],
-  "coins": [{ "slug": "ethereum", "symbol": "eth", "name": "Ethereum" }],
-  "impact": 8.5
+  "coins": [
+    {
+      "slug": "ethereum",
+      "symbol": "eth",
+      "name": "Ethereum",
+      "coingeckoId": "ethereum",
+      "tradingViewSymbol": "BINANCE:ETHUSDT"
+    }
+  ],
+  "impact": 8.5,
+  "impactPolarity": "positive",
+  "impactSummary": "Pectra directly touches wallet UX, rollup economics, and validator income across the Ethereum ecosystem.",
+  "sourceUrl": "https://blog.ethereum.org/2026/02/12/pectra-mainnet-activation",
+  "snapshotUrl": "https://d32bfp67k1q0s7.cloudfront.net/eth-pectra.png",
+  "lastVerifiedAt": "2026-04-19T09:00:00Z",
+  "publishedAt": "2026-02-12T14:22:00Z",
+  "sourcePublishedAt": "2026-02-12T14:19:42Z",
+  "timingType": "scheduled",
+  "eventTimeUtc": "2026-05-06T10:05:00Z",
+  "unlock": null,
+  "createdAt": "2026-02-12T14:22:00Z",
+  "updatedAt": "2026-04-19T09:00:00Z"
 }
 ```
 
@@ -55,7 +78,7 @@ Replace `YOUR_API_KEY` with your key.
 
 | Example | What it does |
 |---|---|
-| [`examples/curl.sh`](examples/curl.sh) | List upcoming events, read one event, look up a coin |
+| [`examples/curl.sh`](examples/curl.sh) | List upcoming events, read one event and its change history, look up a coin |
 | [`examples/python/upcoming_events.py`](examples/python/upcoming_events.py) | Fetch every upcoming event for a coin, page by page |
 | [`examples/javascript/upcoming-events.mjs`](examples/javascript/upcoming-events.mjs) | Same with Node.js 18+ (`fetch`) |
 | [`examples/webhooks/`](examples/webhooks) | Verify the `CMC-Signature` header of a webhook delivery (Node.js, Python, PHP) |
