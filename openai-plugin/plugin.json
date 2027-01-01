@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "coinmarketcal",
-  "version": "1.2.1",
-  "description": "Crypto events calendar: dated, sourced and impact-scored events for 14,000+ coins.",
+  "version": "1.2.2",
+  "description": "The economic calendar for crypto: upcoming events for the coins you follow.",
   "author": {
     "name": "CoinMarketCal",
     "email": "contact@coinmarketcal.com",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "CoinMarketCal",
         "shortDescription": "Crypto events calendar",
-        "longDescription": "CoinMarketCal is a calendar of cryptocurrency events, tracked since 2017: releases, exchange listings, forks, regulation, conferences and more. Each event has an editorial title, a date marked as exact or estimated, the coins it affects, a link to its public page, the original source, a proof screenshot when available, and an impact score with a one-sentence rationale.\n\nThis connector lets an assistant list and filter events by coin, category, date range and keyword, fetch a single event, look up coins and categories, list events that were removed, read how an event changed over time, and read the caller's API quota. Every tool is read-only.",
+        "longDescription": "CoinMarketCal is the economic calendar for crypto, tracked since 2017. See what is coming for the coins you follow, such as token unlocks, upgrades and listings, and which events matter most.\n\nThis connector lets ChatGPT find upcoming events, open an event and see how it changed over time, look up coins and categories, list events that were removed, and check your API quota. Every tool is read-only. Some tools and details depend on your CoinMarketCal plan.",
         "developerName": "CoinMarketCal",
         "category": "Finance",
         "capabilities": [
@@ -100,8 +100,8 @@
         "commerce_description": "This plugin does not sell products or process payments inside ChatGPT."
       },
       "publication": {
-        "countries": ["US", "GB", "FR", "DE", "CA", "AU", "NL", "ES", "IT", "JP", "KR", "SG", "BR", "IN"],
-        "release_notes": "1.2.1: New CoinMarketCal logo and colors. One new read-only tool, get_event_history, shows how an event changed over time."
+        "countries": [],
+        "release_notes": "1.2.2: New CoinMarketCal logo and colors. One new read-only tool, get_event_history, shows how an event changed over time. Clearer description. Country restrictions removed."
       }
     }
   }

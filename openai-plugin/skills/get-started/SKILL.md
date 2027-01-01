@@ -3,9 +3,9 @@ name: get-started
 description: How to use the CoinMarketCal crypto events calendar connector in ChatGPT.
 ---
 
-# CoinMarketCal — get started
+# Get started with CoinMarketCal
 
-Sign in with your CoinMarketCal developer account when prompted. The connector is read-only: it lists and fetches curated crypto events, coins, categories, removals, and your API quota.
+Sign in with your CoinMarketCal developer account when prompted. The connector is read-only: it finds crypto events, shows how an event changed, lists events that were removed, looks up coins and categories, and checks your API quota.
 
 ## Useful prompts
 
@@ -17,5 +17,5 @@ Sign in with your CoinMarketCal developer account when prompted. The connector i
 ## Tips
 
 - Prefer coin **slugs** (e.g. `ethereum`) over tickers; use `list_coins` when unsure.
-- Event dates marked estimated use `displayedDate` (e.g. `Q2 2026`) rather than an exact timestamp.
-- If a filter or sort returns 403, retry without that filter or sort.
+- Event dates marked estimated use `displayedDate` (e.g. `Q2 2027`), not an exact time.
+- On a 403, read the error message. If the plan does not include a filter or a sort, retry without it. If it does not include the tool, do not retry: tell the user.
