@@ -2,7 +2,7 @@
 
 Curated cryptocurrency events calendar for Google Antigravity, powered by the [CoinMarketCal](https://coinmarketcal.com) MCP server (`https://coinmarketcal.com/mcp`).
 
-CoinMarketCal has tracked crypto events since 2017 — releases, exchange listings, hard forks, governance votes, regulatory deadlines, conferences, and more — across 14,000+ coins. Each event includes an editorial title, an exact or estimated date, linked coins, a public CoinMarketCal page with its original source and proof screenshot, and an impact score with rationale.
+CoinMarketCal has tracked crypto events since 2017 — releases, exchange listings, hard forks, governance votes, regulatory deadlines, conferences, and more. Each event includes an editorial title, an exact or estimated date, linked coins, a public CoinMarketCal page with its original source and proof screenshot, and an impact score with rationale.
 
 ## Prerequisites
 
