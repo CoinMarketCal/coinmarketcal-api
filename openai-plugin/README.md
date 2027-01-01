@@ -8,10 +8,10 @@ From this directory:
 
 ```bash
 cd openai-plugin
-zip -r ../coinmarketcal-chatgpt-plugin-1.2.0.zip plugin.json mcp.json assets skills
+zip -r ../coinmarketcal-chatgpt-plugin-1.2.1.zip plugin.json mcp.json assets skills
 ```
 
-Upload `coinmarketcal-chatgpt-plugin-1.2.0.zip` at [platform.openai.com/plugins](https://platform.openai.com/plugins) → **Upload new or existing plugin**. Uploading from chatgpt.com only installs a personal plugin and does not start a directory review.
+Upload `coinmarketcal-chatgpt-plugin-1.2.1.zip` at [platform.openai.com/plugins](https://platform.openai.com/plugins) → **Upload new or existing plugin**. Uploading from chatgpt.com only installs a personal plugin and does not start a directory review.
 
 ## Before upload
 

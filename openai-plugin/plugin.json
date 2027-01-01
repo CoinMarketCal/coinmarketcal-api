@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "coinmarketcal",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Crypto events calendar: dated, sourced and impact-scored events for 14,000+ coins.",
   "author": {
     "name": "CoinMarketCal",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "CoinMarketCal",
         "shortDescription": "Crypto events calendar",
-        "longDescription": "CoinMarketCal is a calendar of cryptocurrency events, tracked since 2017: releases, exchange listings, forks, regulation, conferences and more. Each event has an editorial title, a date marked as exact or estimated, the coins it affects, a link to its public page, the original source, a proof screenshot when available, and an impact score with a one-sentence rationale.\n\nThis connector lets an assistant list and filter events by coin, category, date range and keyword, fetch a single event, look up coins and categories, list events that were removed, and read the caller's API quota. Every tool is read-only.",
+        "longDescription": "CoinMarketCal is a calendar of cryptocurrency events, tracked since 2017: releases, exchange listings, forks, regulation, conferences and more. Each event has an editorial title, a date marked as exact or estimated, the coins it affects, a link to its public page, the original source, a proof screenshot when available, and an impact score with a one-sentence rationale.\n\nThis connector lets an assistant list and filter events by coin, category, date range and keyword, fetch a single event, look up coins and categories, list events that were removed, read how an event changed over time, and read the caller's API quota. Every tool is read-only.",
         "developerName": "CoinMarketCal",
         "category": "Finance",
         "capabilities": [
@@ -32,11 +32,11 @@
         "termsOfServiceURL": "https://coinmarketcal.com/terms-of-service",
         "defaultPrompt": [
           "What's next for Bitcoin?",
-          "Which major catalysts are coming up?",
+          "Which major events are coming up?",
           "Which Ethereum upgrades are planned?"
         ],
-        "brandColor": "#0B1220",
-        "brandColorDark": "#E8EEF7",
+        "brandColor": "#0B1418",
+        "brandColorDark": "#F4F7F9",
         "composerIcon": "./assets/icon.png",
         "composerIconDark": "./assets/icon-dark.png",
         "logo": "./assets/logo.png",
@@ -101,7 +101,7 @@
       },
       "publication": {
         "countries": ["US", "GB", "FR", "DE", "CA", "AU", "NL", "ES", "IT", "JP", "KR", "SG", "BR", "IN"],
-        "release_notes": "1.2.0 — OAuth for ChatGPT and Claude; x-api-key optional for header-based clients; seven read-only tools."
+        "release_notes": "1.2.1: New CoinMarketCal logo and colors. One new read-only tool, get_event_history, shows how an event changed over time."
       }
     }
   }
